@@ -82,3 +82,11 @@ DEFAULT_CATEGORIES = {
 - **Período**: filtra por data de início e fim
 - **Categoria**: seleciona uma ou mais categorias
 - **Buscar**: filtra por texto no título do evento
+
+## License
+
+This project is proprietary software. You are welcome to download and use the code strictly for **personal and private purposes**. 
+
+However, commercial use, modification for public distribution, and direct redistribution of the source code are **strictly prohibited**. Any sharing must be done by linking directly to this original repository.
+
+For full legal terms, please refer to the [LICENSE](https://github.com/vulgorafs/AgendaDashboard/blob/main/LICENSE.txt) file.
